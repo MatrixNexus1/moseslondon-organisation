@@ -15,3 +15,496 @@
 @media(max-width:1000px){.business-grid{grid-template-columns:repeat(2,1fr)}.intro-grid{gap:50px}.ecosystem-layout{gap:25px}.contact-grid{gap:45px}.footer-main{grid-template-columns:1.2fr 1fr 1.3fr;gap:30px}.footer-social{grid-column:2/4}.hero h1{font-size:58px}}
 @media(max-width:700px){.page-width{width:min(100% - 40px,560px)}.nav-shell{width:calc(100% - 40px)}.site-header{height:72px}.menu-toggle{display:block;cursor:pointer}.desktop-nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:18px 22px 25px;box-shadow:0 18px 25px rgba(16,28,53,.1);flex-direction:column;align-items:stretch;gap:0}.desktop-nav.mobile-visible{display:flex}.desktop-nav>a{padding:14px 4px;border-bottom:1px solid #edf0f5}.desktop-nav .nav-contact{margin-top:12px;justify-content:center;border:0}.section-pad{padding:78px 0}.hero{height:auto;min-height:690px}.hero-image{background-position:58% center}.hero h1{font-size:clamp(39px,10vw,56px);letter-spacing:-2.5px;margin-top:27px}.hero-lede{font-size:13px}.hero-bottomline{margin-top:65px;gap:9px;font-size:7px;letter-spacing:1px}.hero-bottomline .line{width:15px}.hero-index{bottom:24px}.orbit-one{right:-350px}.orbit-two{right:-280px}.intro-grid{grid-template-columns:1fr;gap:24px}.section-heading{font-size:39px}.intro-copy{padding-top:0}.values-row{grid-template-columns:repeat(2,1fr);row-gap:23px;margin-top:55px}.section-top{display:block;margin-bottom:35px}.section-aside{margin-top:25px}.business-grid{grid-template-columns:1fr;gap:14px}.card-image{height:210px}.card-body h3{min-height:0}.card-body p{min-height:0}.ecosystem-layout{grid-template-columns:1fr;gap:30px}.ecosystem-visual{height:390px;transform:scale(.86);transform-origin:center}.eco-ring{width:340px;height:340px}.ring-b{width:250px;height:250px}.node-2{right:calc(12%)}.node-4{right:calc(13%)}.node-6{left:calc(13%)}.node-8{left:calc(12%)}.vision-section{min-height:630px}.vision-content{padding:80px 0}.vision-content h2{font-size:42px;letter-spacing:-2px}.updates-placeholder{padding:25px;align-items:flex-start;flex-wrap:wrap;gap:17px}.updates-placeholder>div:nth-child(2){flex:1 1 70%}.coming-soon{margin-left:77px}.contact-grid{grid-template-columns:1fr;gap:36px}.contact-form{padding:27px 22px}.form-row{grid-template-columns:1fr;gap:0}.footer-main{grid-template-columns:1fr 1fr;gap:35px 22px}.footer-brand{grid-column:1/3}.footer-social{grid-column:auto}.footer-bottom{flex-wrap:wrap;line-height:1.6}.business-modal{grid-template-columns:1fr;max-height:92vh}.modal-image{min-height:220px;max-height:220px}.modal-content{padding:30px 24px}.modal-content h2{font-size:24px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Additional flyer sections — uses the original MosesLondon colour palette and typography. */
+.group-section{background:#fff;color:var(--ink)}
+.group-intro{max-width:850px;border-left:3px solid var(--blue);padding:4px 0 4px 24px;margin:0 0 38px}
+.group-intro h3,.info-panel h3,.leadership-panel h3,.sdg-panel h3,.platform-panel h3{font:700 20px/1.35 Manrope,sans-serif;color:var(--navy);margin:12px 0}
+.group-intro p{font-size:13px;line-height:1.9;color:#69758a;margin:0 0 20px}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:30px 0}
+.info-panel,.leadership-panel,.sdg-panel,.platform-panel{border:1px solid #e5e9f0;background:#fff;padding:28px 30px}
+.info-panel ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.info-panel li{font-size:12px;line-height:1.6;color:#536078;padding-left:19px;position:relative}
+.info-panel li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;border-radius:50%;background:var(--teal)}
+.leadership-panel{margin:18px 0}
+.leadership-top{width:min(420px,100%);margin:18px auto 0;padding:13px 18px;background:var(--navy);color:#fff;text-align:center;display:flex;flex-direction:column;gap:4px}
+.leadership-top strong{font:700 13px Manrope}.leadership-top span{font-size:10px;color:#c4cfe0}
+.leadership-ceo{background:var(--blue);margin-top:8px}
+.leadership-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:18px}
+.leadership-grid div{background:#f2f5fa;border:1px solid #e5e9f0;padding:13px 10px;text-align:center;font-size:10px;line-height:1.5;color:#34435d;font-weight:600}
+.sdg-panel,.platform-panel{margin-top:18px}
+.sdg-panel>p{font-size:12px;color:#69758a;line-height:1.7}
+.sdg-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.sdg-list span{padding:15px 13px;background:#f2f5fa;border-left:3px solid var(--blue);font-size:11px;font-weight:700;line-height:1.5;color:var(--navy)}
+.platform-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:20px}
+.platform-item{min-height:92px;background:#f4f6fa;padding:17px 13px;display:flex;flex-direction:column;justify-content:center;gap:7px;border-bottom:2px solid var(--blue)}
+.platform-item strong{font:800 15px Manrope;color:var(--navy)}
+.platform-item span{font-size:10px;line-height:1.4;color:#68748a}
+.node-9{top:25px;right:calc(29%);color:#d69c2d}.node-10{top:25px;left:calc(29%);color:var(--blue)}
+@media(max-width:1000px){.leadership-grid{grid-template-columns:repeat(2,1fr)}.platform-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.info-grid{grid-template-columns:1fr}.info-panel,.leadership-panel,.sdg-panel,.platform-panel{padding:23px 20px}.leadership-grid{grid-template-columns:1fr 1fr}.sdg-list{grid-template-columns:1fr 1fr}.platform-grid{grid-template-columns:1fr 1fr}.group-intro{padding-left:17px}}
+
+/* =========================================
+   MOSESLONDON CONNECTED SDG NETWORK
+========================================= */
+
+.sdg-panel {
+  position: relative;
+  overflow: hidden;
+  margin-top: 22px;
+  padding: 42px 35px;
+  border: 0;
+  border-radius: 14px;
+  color: #fff;
+  background:
+    radial-gradient(circle at 50% 15%, rgba(36,107,253,.24), transparent 38%),
+    linear-gradient(135deg, #0b1831, #142d48 65%, #0b2634);
+  box-shadow: 0 20px 55px rgba(16,28,53,.16);
+}
+
+.sdg-panel .card-kicker {
+  color: #72d9ca;
+}
+
+.sdg-panel h3 {
+  color: #fff;
+  font-size: 26px;
+}
+
+.sdg-intro {
+  max-width: 650px;
+  color: #bdcbdc;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.sdg-network {
+  position: relative;
+  margin-top: 35px;
+  text-align: center;
+}
+
+.sdg-hub {
+  position: relative;
+  z-index: 2;
+  width: min(340px, 90%);
+  margin: 0 auto;
+  padding: 23px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid rgba(114,217,202,.55);
+  border-radius: 12px;
+  background: linear-gradient(135deg, #203d60, #10223d);
+  box-shadow: 0 0 25px rgba(19,184,166,.16);
+  animation: hubGlow 3s ease-in-out infinite;
+}
+
+.hub-label {
+  color: #72d9ca;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.sdg-hub strong {
+  color: #fff;
+  font: 800 23px Manrope, sans-serif;
+  letter-spacing: 1px;
+}
+
+.sdg-hub small {
+  color: #bdcbdc;
+  font-size: 10px;
+}
+
+.sdg-network-line {
+  position: relative;
+  width: 2px;
+  height: 58px;
+  margin: 0 auto;
+  background: rgba(114,217,202,.45);
+}
+
+.sdg-network-line::after {
+  content: "";
+  position: absolute;
+  width: calc(300% + 30px);
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(114,217,202,.55);
+}
+
+.sdg-network-line span {
+  position: absolute;
+  z-index: 2;
+  left: -4px;
+  top: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #72d9ca;
+  box-shadow: 0 0 14px #72d9ca;
+  animation: networkPulse 1.8s linear infinite;
+}
+
+.sdg-goals {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 34px 16px;
+  margin-top: 0;
+}
+
+.sdg-goal {
+  position: relative;
+  min-height: 165px;
+  padding: 19px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 9px;
+  color: #fff;
+  overflow: visible;
+  transition: transform .3s ease, box-shadow .3s ease;
+  animation: goalAppear .7s both;
+}
+
+.sdg-goal::before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 35px;
+  left: 50%;
+  top: -35px;
+  background: rgba(114,217,202,.55);
+}
+
+.sdg-goal::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  left: calc(50% - 3px);
+  top: -4px;
+  border-radius: 50%;
+  background: #72d9ca;
+  box-shadow: 0 0 12px #72d9ca;
+}
+
+.sdg-goal:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 14px 30px rgba(0,0,0,.25);
+}
+
+.sdg-goal-number {
+  font: 800 27px Manrope, sans-serif;
+  margin-bottom: 9px;
+}
+
+.sdg-goal-line {
+  width: 35px;
+  height: 3px;
+  margin-bottom: 11px;
+  border-radius: 5px;
+  background: rgba(255,255,255,.8);
+}
+
+.sdg-goal strong {
+  color: #fff;
+  font: 700 12px/1.5 Manrope, sans-serif;
+}
+
+.sdg-goal p {
+  margin-top: 7px;
+  color: rgba(255,255,255,.83);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.sdg-goal-3 { background: linear-gradient(135deg, #4c9f38, #286b24); }
+.sdg-goal-8 { background: linear-gradient(135deg, #a21942, #71112f); }
+.sdg-goal-9 { background: linear-gradient(135deg, #fd6925, #b84416); }
+.sdg-goal-11 { background: linear-gradient(135deg, #fd9d24, #b96b0c); }
+.sdg-goal-13 { background: linear-gradient(135deg, #3f7e44, #24542c); }
+.sdg-goal-17 { background: linear-gradient(135deg, #19486a, #102e48); }
+
+.sdg-goal:nth-child(2) { animation-delay: .1s; }
+.sdg-goal:nth-child(3) { animation-delay: .2s; }
+.sdg-goal:nth-child(4) { animation-delay: .3s; }
+.sdg-goal:nth-child(5) { animation-delay: .4s; }
+.sdg-goal:nth-child(6) { animation-delay: .5s; }
+
+/* Animations */
+
+@keyframes networkPulse {
+  0% { top: 0; opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { top: 52px; opacity: 0; }
+}
+
+@keyframes hubGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(19,184,166,.12);
+  }
+  50% {
+    box-shadow: 0 0 32px rgba(19,184,166,.35);
+  }
+}
+
+@keyframes goalAppear {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive layout */
+
+@media(max-width:900px) {
+  .sdg-goals {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sdg-network-line::after {
+    display: none;
+  }
+}
+
+@media(max-width:600px) {
+  .sdg-panel {
+    padding: 27px 17px;
+  }
+
+  .sdg-panel h3 {
+    font-size: 21px;
+  }
+
+  .sdg-goals {
+    gap: 25px 10px;
+  }
+
+  .sdg-goal {
+    min-height: 160px;
+    padding: 14px 10px;
+  }
+
+  .sdg-goal strong {
+    font-size: 10px;
+  }
+
+  .sdg-goal p {
+    font-size: 9px;
+  }
+
+  .sdg-hub strong {
+    font-size: 19px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  .sdg-hub,
+  .sdg-network-line span,
+  .sdg-goal {
+    animation: none;
+  }
+
+  .sdg-goal {
+    transition: none;
+  }
+}
+
+/* =========================================
+   MOSESLONDON ROTATING BUSINESS ECOSYSTEM
+========================================= */
+
+
+/* =========================================
+   MOSESLONDON PRECISE CLOCKWISE ORBIT
+========================================= */
+
+.ecosystem-visual {
+  --orbit-radius: 195px;
+}
+
+.ecosystem-visual .eco-orbit {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  animation: mlClockwiseOrbit 24s linear infinite;
+  transform-origin: center center;
+}
+
+/* Every icon sits on the same circular path */
+.ecosystem-visual .eco-orbit .eco-node {
+  top: 50%;
+  left: 50%;
+  right: auto;
+  bottom: auto;
+  margin: -26px 0 0 -26px;
+  animation: mlKeepIconsUpright 24s linear infinite;
+}
+
+/* Ten equally spaced positions on the circle */
+.ecosystem-visual .eco-orbit .node-1 {
+  top: calc(50% - 195px);
+  left: 50%;
+}
+
+.ecosystem-visual .eco-orbit .node-2 {
+  top: calc(50% - 157.8px);
+  left: calc(50% + 114.7px);
+}
+
+.ecosystem-visual .eco-orbit .node-3 {
+  top: calc(50% - 60.3px);
+  left: calc(50% + 185.6px);
+}
+
+.ecosystem-visual .eco-orbit .node-4 {
+  top: calc(50% + 60.3px);
+  left: calc(50% + 185.6px);
+}
+
+.ecosystem-visual .eco-orbit .node-5 {
+  top: calc(50% + 157.8px);
+  left: calc(50% + 114.7px);
+}
+
+.ecosystem-visual .eco-orbit .node-6 {
+  top: calc(50% + 195px);
+  left: 50%;
+}
+
+.ecosystem-visual .eco-orbit .node-7 {
+  top: calc(50% + 157.8px);
+  left: calc(50% - 114.7px);
+}
+
+.ecosystem-visual .eco-orbit .node-8 {
+  top: calc(50% + 60.3px);
+  left: calc(50% - 185.6px);
+}
+
+.ecosystem-visual .eco-orbit .node-9 {
+  top: calc(50% - 60.3px);
+  left: calc(50% - 185.6px);
+}
+
+.ecosystem-visual .eco-orbit .node-10 {
+  top: calc(50% - 157.8px);
+  left: calc(50% - 114.7px);
+}
+
+/* Keep the ML logo stationary */
+.ecosystem-visual .eco-center {
+  position: relative;
+  z-index: 5;
+  animation: centerGlow 3s ease-in-out infinite;
+}
+
+/* Keep the caption stationary */
+.ecosystem-visual .eco-caption {
+  z-index: 6;
+}
+
+/* Rotate the entire orbit clockwise */
+@keyframes mlClockwiseOrbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Counter-rotate icons so their symbols stay upright */
+@keyframes mlKeepIconsUpright {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+/* Pause when the user hovers */
+.ecosystem-visual:hover .eco-orbit,
+.ecosystem-visual:hover .eco-orbit .eco-node {
+  animation-play-state: paused;
+}
+
+/* Smaller orbit on mobile */
+@media (max-width: 700px) {
+  .ecosystem-visual {
+    --orbit-radius: 170px;
+  }
+
+  .ecosystem-visual .eco-orbit .node-1 {
+    top: calc(50% - 170px);
+    left: 50%;
+  }
+
+  .ecosystem-visual .eco-orbit .node-2 {
+    top: calc(50% - 137.5px);
+    left: calc(50% + 99.9px);
+  }
+
+  .ecosystem-visual .eco-orbit .node-3 {
+    top: calc(50% - 52.6px);
+    left: calc(50% + 161.8px);
+  }
+
+  .ecosystem-visual .eco-orbit .node-4 {
+    top: calc(50% + 52.6px);
+    left: calc(50% + 161.8px);
+  }
+
+  .ecosystem-visual .eco-orbit .node-5 {
+    top: calc(50% + 137.5px);
+    left: calc(50% + 99.9px);
+  }
+
+  .ecosystem-visual .eco-orbit .node-6 {
+    top: calc(50% + 170px);
+    left: 50%;
+  }
+
+  .ecosystem-visual .eco-orbit .node-7 {
+    top: calc(50% + 137.5px);
+    left: calc(50% - 99.9px);
+  }
+
+  .ecosystem-visual .eco-orbit .node-8 {
+    top: calc(50% + 52.6px);
+    left: calc(50% - 161.8px);
+  }
+
+  .ecosystem-visual .eco-orbit .node-9 {
+    top: calc(50% - 52.6px);
+    left: calc(50% - 161.8px);
+  }
+
+  .ecosystem-visual .eco-orbit .node-10 {
+    top: calc(50% - 137.5px);
+    left: calc(50% - 99.9px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ecosystem-visual .eco-orbit,
+  .ecosystem-visual .eco-orbit .eco-node,
+  .ecosystem-visual .eco-center {
+    animation: none;
+  }
+}
